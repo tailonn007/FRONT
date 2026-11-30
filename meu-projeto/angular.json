@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "6b2f74b8-f056-4ce6-a851-c2c1b49d49b8"
   },
   "newProjectRoot": "projects",
   "projects": {
