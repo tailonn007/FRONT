@@ -7,6 +7,9 @@ import { provideClientHydration, withEventReplay } from '@angular/platform-brows
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideRouter(routes), provideClientHydration(withEventReplay())
+    provideRouter(routes), 
+    
+    //Livera o HttpCLient (equivalente ao axios)
+    provideClientHydration(withEventReplay())
   ]
 };

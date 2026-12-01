@@ -1,1 +1,16 @@
-<p>clientes works!</p>
+<section>
+  <div>
+    <h2>Clientes Cadastrados</h2>
+    <p>Lista de todos os clientes registrados no sistema.</p>
+
+    <div *ngIf="clientes.length === 0">
+      <p>Nenhum cliente cadastrado.</p>
+    </div>
+
+    <div *ngFor="let cliente of clientes" style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+      <p><strong>Nome:</strong> {{ cliente.nome }}</p>
+      <p><strong>E-mail:</strong> {{ cliente.email }}</p>
+      <p><strong>Telefone:</strong> {{ cliente.telefone }}</p>
+    </div>
+  </div>
+</section>
