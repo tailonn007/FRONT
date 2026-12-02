@@ -16,4 +16,7 @@ public class Funcionario {
   private String cpf;
   public String getCpf() { return cpf; }
   public void setCpf(String valor) { this.cpf = valor; }
+  private String setor;
+  public String getSetor() { return setor; }
+  public void setSetor(String valor) { this.setor = valor; }
 }
