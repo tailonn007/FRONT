@@ -22,4 +22,7 @@ public class Funcionario {
   private String cargo;
   public String getCargo() { return cargo; }
   public void setCargo(String valor) { this.cargo = valor; }
+  private String endereco;
+  public String getEndereco() { return endereco; }
+  public void setEndereco(String valor) { this.endereco = valor; }
 }
