@@ -1,4 +1,4 @@
-﻿package com.exemplo.funcionarios.funcionario;
+package com.exemplo.funcionarios.funcionario;
 
 import jakarta.persistence.*;
 
