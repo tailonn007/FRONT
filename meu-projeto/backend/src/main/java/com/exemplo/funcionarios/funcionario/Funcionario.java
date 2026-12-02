@@ -19,4 +19,7 @@ public class Funcionario {
   private String setor;
   public String getSetor() { return setor; }
   public void setSetor(String valor) { this.setor = valor; }
+  private String cargo;
+  public String getCargo() { return cargo; }
+  public void setCargo(String valor) { this.cargo = valor; }
 }
