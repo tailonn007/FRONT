@@ -10,4 +10,7 @@ public class Funcionario {
   private String nome;
   public String getNome() { return nome; }
   public void setNome(String valor) { this.nome = valor; }
+  private String email;
+  public String getEmail() { return email; }
+  public void setEmail(String valor) { this.email = valor; }
 }
