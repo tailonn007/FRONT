@@ -1,8 +1,5 @@
 ﻿import { Component } from '@angular/core';
-import { FormsModule } from '@angular/forms';
+import { RouterOutlet } from '@angular/router';
 
-@Component({ selector: 'app-root', imports: [FormsModule], templateUrl: './app.html', styleUrl: './app.css' })
-export class App {
-  funcionario: any = {};
-  salvar(): void { window.alert('Funcionário cadastrado!'); }
-}
+@Component({ selector: 'app-root', imports: [RouterOutlet], template: '<router-outlet />' })
+export class App {}

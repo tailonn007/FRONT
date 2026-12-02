@@ -1,0 +1,9 @@
+﻿<main><section class="card"><p class="eyebrow">GESTÃO DE PESSOAS</p><h1>Cadastro de funcionários</h1><p class="intro">Preencha os dados para cadastrar um novo funcionário.</p><form (ngSubmit)="salvar()">
+  <label>Nome<input name="nome" [(ngModel)]="funcionario.nome" required /></label>
+  <label>Email<input name="email" type="email" [(ngModel)]="funcionario.email" required /></label>
+  <label>CPF<input name="cpf" [(ngModel)]="funcionario.cpf" required /></label>
+  <label>Setor<input name="setor" [(ngModel)]="funcionario.setor" required /></label>
+  <label>Cargo<input name="cargo" [(ngModel)]="funcionario.cargo" required /></label>
+  <label>Endereço<input name="endereco" [(ngModel)]="funcionario.endereco" required /></label>
+  <button type="submit">Cadastrar funcionário</button>
+</form><p role="status">{{ mensagem }}</p></section></main>
