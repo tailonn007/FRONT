@@ -1,0 +1,13 @@
+﻿package com.exemplo.funcionarios.funcionario;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "funcionarios")
+public class Funcionario {
+  @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+  private Long id;
+  private String nome;
+  public String getNome() { return nome; }
+  public void setNome(String valor) { this.nome = valor; }
+}

@@ -1,1 +1,11 @@
-﻿main { max-width: 720px; margin: 4rem auto; font-family: Arial, sans-serif; }
+﻿:host { display:block; min-height:100vh; background:#f3f6fb; font-family:Arial,sans-serif; }
+main { max-width:680px; margin:0 auto; padding:56px 20px; }
+.card { background:white; padding:36px; border-radius:16px; box-shadow:0 12px 32px #172b4d12; }
+.eyebrow { color:#4169e1; font-size:12px; font-weight:bold; letter-spacing:1.4px; }
+h1 { margin:10px 0; color:#172b4d; }
+.intro { color:#64748b; margin-bottom:28px; }
+form { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+label { display:grid; gap:8px; color:#334155; font-weight:600; font-size:14px; }
+input { box-sizing:border-box; width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:8px; font:inherit; }
+button { grid-column:1/-1; padding:13px; border:0; border-radius:8px; background:#3157c8; color:white; font-weight:bold; cursor:pointer; }
+@media(max-width:540px){ form { grid-template-columns:1fr; } }
